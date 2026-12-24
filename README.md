@@ -2,9 +2,10 @@
 
 <p>👋 Hey! I'm Manthan, building things I wish existed.</p>
 
-<h3>My product</h3>
+<h3>My products</h3>
 
-<table><tr><td><img src="assets/logo.svg" width="72" alt="FeintBox logo"></td><td><b>FeintBox</b> gives your AI agent real jobs in practice Windows apps, then shows you exactly where it goes wrong.<br><img alt="Launching January 11, 2027" src="https://img.shields.io/badge/-Launching_January_11,_2027-ffd23f?style=flat-square"> <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D4?style=flat-square"></td></tr></table>
+<table><tr><td><img src="assets/logo.svg" width="72" alt="FeintBox logo"></td><td><b>FeintBox</b> gives your AI agent real jobs in practice Windows apps, then shows you exactly where it goes wrong.<br><img alt="Launching January 11, 2027" src="https://img.shields.io/badge/-Launching_January_11,_2027-ffd23f?style=flat-square"> <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D4?style=flat-square"></td></tr>
+<tr><td><img src="assets/code-reviewer.svg" width="72" alt="Code reviewer logo"></td><td><b>Code reviewer</b> checks code written by AI and finds the problems it often leaves behind.<br><img alt="Name not decided yet" src="https://img.shields.io/badge/-Name_not_decided_yet-6D5BD0?style=flat-square"> <img alt="in progress" src="https://img.shields.io/badge/-in_progress-d29922?style=flat-square"></td></tr></table>
 
 <h3>Things I code with</h3>
 
@@ -20,7 +21,7 @@
 <tr><td><a href="https://github.com/ManthanDk/nora"><b>Nora</b></a></td><td>A voice assistant that runs on your own Windows PC</td><td><img alt="in progress" src="https://img.shields.io/badge/-in_progress-d29922?style=flat-square"></td></tr>
 <tr><td><a href="https://github.com/ManthanDk/TicketChance-showcase"><b>TicketChance</b></a></td><td>Will your waitlisted train seat confirm?</td><td><img alt="demo" src="https://img.shields.io/badge/-demo-2ea043?style=flat-square"></td></tr>
 <tr><td><a href="https://github.com/ManthanDk/SabziMandi"><b>SabziMandi</b></a></td><td>Tomorrow's vegetable price: sell or wait?</td><td><img alt="demo" src="https://img.shields.io/badge/-demo-2ea043?style=flat-square"></td></tr>
-<tr><td><a href="https://github.com/ManthanDk/visual-research"><b>visual-research</b></a></td><td>Web research inside Claude, with pictures</td><td><img alt="plugin" src="https://img.shields.io/badge/-plugin-1f6feb?style=flat-square"></td></tr>
+<tr><td><img src="assets/visual-research.png" width="20" alt=""> <a href="https://github.com/ManthanDk/visual-research"><b>visual-research</b></a></td><td>Web research inside Claude, with pictures</td><td><img alt="plugin" src="https://img.shields.io/badge/-plugin-1f6feb?style=flat-square"></td></tr>
 </tbody></table>
 
 <h3>Where to find me</h3>
