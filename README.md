@@ -1,26 +1,24 @@
-<img src="assets/banner.svg" alt="Manthan. I build tools for people who build AI agents." width="100%">
+<p><picture><source media="(max-width: 600px)" srcset="assets/globe-phone.svg"><img src="assets/globe.svg" width="100%" alt="Manthan is building FeintBox, which tests AI agents: 11 practice apps, 99 jobs, for Windows 10 and 11. It launches on January 11, 2027. A line of light runs round an Earth drawn in letters."></picture></p>
 
-Self-taught developer in India. I take an idea all the way to a working product, with AI as my co-worker.
+<p>👋 Hey! I'm Manthan, building things I wish existed.</p>
 
-## Now
+<h3>My product</h3>
 
-**FeintBox**: a test range for AI agents that use a computer. Your agent gets real jobs in practice Windows apps, and you see
-exactly where it fails, step by step. Launching January 11, 2027.
+<table><tr><td><img src="assets/logo.svg" width="72" alt="FeintBox logo"></td><td><b>FeintBox</b> gives your AI agent real jobs in practice Windows apps, then shows you exactly where it goes wrong.<br><img alt="Launching January 11, 2027" src="https://img.shields.io/badge/-Launching_January_11,_2027-ffd23f?style=flat-square"> <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D4?style=flat-square"></td></tr></table>
 
-## Projects
+<h3>Things I code with</h3>
 
-| | |
-|---|---|
-| **[Nora](https://github.com/ManthanDk/nora)** | A voice assistant for Windows that runs on your own PC. Early and rough, and contributors are welcome. |
-| **[SkillFloor HQ](https://github.com/ManthanDk/skillfloor-hq)** | A pixel-art office that shows Claude Code working. |
-| **[SabziMandi](https://github.com/ManthanDk/SabziMandi)** | Predicts tomorrow's vegetable price at an Indian mandi, and says sell or wait in Hindi or Marathi. |
-| **[TicketChance](https://github.com/ManthanDk/TicketChance-showcase)** | Will your waitlisted train ticket confirm? A demo on sample data. |
-| **[visual-research](https://github.com/ManthanDk/visual-research)** | A Claude plugin for web research that answers inside the chat, with pictures and sources. |
+<p><img alt="Python" src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white"> <img alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"> <img alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white"> <img alt="Qt" src="https://img.shields.io/badge/-Qt-41CD52?style=flat-square&logo=qt&logoColor=white"> <img alt="FastAPI" src="https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"> <img alt="Django" src="https://img.shields.io/badge/-Django-0C4B33?style=flat-square&logo=django&logoColor=white"> <img alt="scikit-learn" src="https://img.shields.io/badge/-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"> <img alt="Streamlit" src="https://img.shields.io/badge/-Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"> <img alt="Git" src="https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white"></p>
 
-## Mostly working with
+<h3>Projects</h3>
 
-Python, TypeScript and Windows desktop apps.
+<table><thead><tr><th>🎁 Project</th><th>📚 What it does</th><th>🚦 Status</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/ManthanDk/nora"><b>Nora</b></a></td><td>A voice assistant that runs on your own Windows PC</td><td><img alt="in progress" src="https://img.shields.io/badge/-in_progress-d29922?style=flat-square"></td></tr>
+<tr><td><a href="https://github.com/ManthanDk/TicketChance-showcase"><b>TicketChance</b></a></td><td>Will your waitlisted train seat confirm?</td><td><img alt="demo" src="https://img.shields.io/badge/-demo-2ea043?style=flat-square"></td></tr>
+<tr><td><a href="https://github.com/ManthanDk/SabziMandi"><b>SabziMandi</b></a></td><td>Tomorrow's vegetable price: sell or wait?</td><td><img alt="demo" src="https://img.shields.io/badge/-demo-2ea043?style=flat-square"></td></tr>
+<tr><td><a href="https://github.com/ManthanDk/visual-research"><b>visual-research</b></a></td><td>Web research inside Claude, with pictures</td><td><img alt="plugin" src="https://img.shields.io/badge/-plugin-1f6feb?style=flat-square"></td></tr>
+</tbody></table>
 
-## Say hello
+<h3>Where to find me</h3>
 
-[LinkedIn](https://www.linkedin.com/in/manthan-d-507083283/)
+<p><a href="https://www.linkedin.com/in/manthan-d-507083283/"><img alt="LinkedIn" src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square"></a> <a href="https://github.com/ManthanDk"><img alt="GitHub" src="https://img.shields.io/badge/-GitHub-24292f?style=flat-square&logo=github&logoColor=white"></a></p>
