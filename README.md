@@ -1,8 +1,8 @@
-<p><picture><source media="(max-width: 600px)" srcset="assets/globe-phone.svg"><img src="assets/globe.svg" width="100%" alt="Manthan is building FeintBox, which tests AI agents: 11 practice apps, 99 jobs, for Windows 10 and 11. It launches on January 11, 2027. A line of light runs round an Earth drawn in letters."></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="assets/globe-phone.svg"><img src="assets/globe.svg" width="100%" alt="Manthan is building FeintBox, which tests AI agents: 11 practice apps, 99 jobs, for Windows 10 and 11. It launches in January 2027. A line of light runs round an Earth drawn in letters."></picture></p>
 
 <h3>My products</h3>
 
-<table><tr><td><img src="assets/logo.svg" width="72" alt="FeintBox logo"></td><td><b>FeintBox</b> gives your AI agent real jobs in practice Windows apps, then shows you exactly where it goes wrong.<br><img alt="Launching January 11, 2027" src="https://img.shields.io/badge/-Launching_January_11,_2027-ffd23f?style=flat-square"> <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D4?style=flat-square"></td></tr>
+<table><tr><td><img src="assets/logo.svg" width="72" alt="FeintBox logo"></td><td><b>FeintBox</b> gives your AI agent real jobs in practice Windows apps, then shows you exactly where it goes wrong.<br><img alt="Launching January 2027" src="https://img.shields.io/badge/-Launching_January_2027-ffd23f?style=flat-square"> <img alt="Windows" src="https://img.shields.io/badge/-Windows-0078D4?style=flat-square"></td></tr>
 <tr><td><img src="assets/code-reviewer.svg" width="72" alt="Code reviewer logo"></td><td><b>Code reviewer</b> checks code written by AI and finds the problems it often leaves behind.<br><img alt="Name not decided yet" src="https://img.shields.io/badge/-Name_not_decided_yet-6D5BD0?style=flat-square"> <img alt="in progress" src="https://img.shields.io/badge/-in_progress-d29922?style=flat-square"></td></tr></table>
 
 <h3>Things I code with</h3>
